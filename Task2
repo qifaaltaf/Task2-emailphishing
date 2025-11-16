@@ -1,0 +1,74 @@
+Task 2 – Fake Bank “Account Verification Required” Email Analysis
+
+Date: Sat Nov 15, 2025**
+
+Purpose of This Task
+
+The goal of this task was to examine a suspicious email pretending to be from a bank. The message claimed that my account needed immediate verification. I analyzed the email to find signs that it was actually a phishing attempt.
+
+Steps I Followed
+1. Inspecting the Sender Address
+
+The email appeared to come from “Secure Banking Team”, but when I checked the actual sender address, it was:
+banking-alert@verify-secure-clientportal.info
+
+This domain is not connected to any real bank. This was the first major red flag.
+
+2. Reading the Email Body
+
+The message said my banking account would be blocked within 12 hours unless I verified my identity.
+This kind of pressure and urgency is a classic phishing strategy to make users panic.
+
+3. Checking the Link Provided
+
+There was a “Verify Now” button.
+After hovering over it, I saw the real URL:
+http://bank-security-check-user-authentication.com
+
+This has nothing to do with a real bank domain.
+Phishing links often look official at first glance but are completely fake.
+
+4. Verifying Technical Details Through Header Analysis
+
+I copied the email header and used an online analyzer.
+The results showed:
+
+SPF → Failed
+
+DKIM → Not present
+
+The email originated from a random server location unrelated to the bank
+
+These failures clearly indicate the email did not come from an official banking system.
+
+5. Identifying Language Problems
+
+I found:
+
+Unprofessional sentence structure
+
+Capital letters used randomly
+
+Small spelling mistakes like “securty” and “veriffication”
+
+Real banks do not send poorly written emails.
+
+Final Conclusion
+
+After analyzing the sender, links, header, tone, and writing quality, it was clear that this message was a phishing email designed to steal banking credentials.
+This email should not be trusted, and no links should be opened.
+
+Key Warning Signs Found
+
+Suspicious sender domain
+
+Urgent threats about account closure
+
+Fake verification link
+
+Failed SPF/DKIM authentication
+
+Grammar and spelling errors
+
+Not sent from official bank servers
+
